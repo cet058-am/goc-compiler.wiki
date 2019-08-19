@@ -1,7 +1,5 @@
 # goc-compiler
 
-## [Wiki do projeto da matéria](https://github.com/cet058/2019.1/wiki#detalhes-do-projeto)
-
 ## [Visualizador de Árvore Sintática](http://mshang.ca/syntree/)
 
 # Roadmap
